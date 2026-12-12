@@ -1,0 +1,5 @@
+{
+  "name": "fedek-report",
+  "version": "0.1.0",
+  "description": "Builds a FEDEK accreditation course file (ders dosyası) for one undergraduate course and one semester as a single bookmarked PDF: cover, syllabus, grade sheet, assessment form, questions/solutions/best/worst papers, and term report with question-wise analysis."
+}
