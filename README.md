@@ -25,7 +25,7 @@ skill. The ordinary Chat tab cannot open local files or run Word, so the report 
 - Microsoft Word (Word files are converted to PDF through Word)
 - Python 3 with `python-docx`, `openpyxl`, `matplotlib`, `Pillow`, `pypdf`
 - poppler (`pdftotext`, `pdfinfo`, `pdftoppm`, `pdfunite`) and Ghostscript
-- The commission's templates: cover page and Başarı Değerlendirme Formu (`.docx`)
+- The commission's templates (cover page, Başarı Değerlendirme Formu): blank copies are in `templates/`
 
 If something is missing, ask Claude to install what the skill needs.
 
@@ -49,14 +49,18 @@ Put the material of one course and term in one folder (grade workbook with final
 student papers, OBS survey PDF, OBS course information package in English and Turkish), start Claude in that folder and
 write, for example:
 
-> Prepare the FEDEK report for CHEM 3xx, 2025-2026 Spring. Templates are in ...\FEDEK_Komisyon_Request, the final PDF
-> goes to ...\FEDEK_ALL_CLASSES.
+> Prepare the FEDEK report for CHEM 3xx, 2025-2026 Spring. The final PDF goes to ...\FEDEK_ALL_CLASSES.
+
+## Tutorial
+
+[docs/tutorial.pdf](docs/tutorial.pdf): the whole workflow in seven slides.
 
 ## What is in the skill
 
 - `skills/fedek-report/SKILL.md` — contents of the report, workflow, rules, technical notes
 - `skills/fedek-report/reference_build_exam_course.py` — a complete build script of one exam-type course, with all
   personal names replaced by placeholders; Claude adapts it to your course
+- `templates/` — the department's blank cover page and assessment form, and its list of required items
 
 The skill was written for the Chemistry Department of Gebze Technical University. Other departments can use it if their
 FEDEK commission asks for the same items; tell Claude what differs.

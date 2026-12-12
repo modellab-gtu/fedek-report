@@ -21,8 +21,10 @@ intermediate. The instructor decides which course and term to do. Work one cours
 6. **Ders Dönem Raporu** (term report, Turkish): student counts, statistics table, letter bar chart, OBS survey results,
    question-wise evaluation linked to the course learning outcomes (ÖÇ), general evaluation.
 
-The commission's own list and blank templates are in the instructor's FEDEK folder (ask where; for the first user it is
-`FEDEK_ALL_CLASSES/FEDEK_Komisyon_Request/`). Read `email.txt` and `FEDEK-Ders Dosyasi icerigi_kimya.docx` there once.
+The commission's list of required items and the blank templates (`Ders Dosyası Kapak Sayfası.docx`, `Başarı Değerlendirme Formu.docx`,
+`FEDEK-Ders Dosyasi icerigi_kimya.docx`) are in the `templates/` folder of this plugin when it was installed as a plugin. If the
+instructor has their own or newer copies (for the first user: `FEDEK_ALL_CLASSES/FEDEK_Komisyon_Request/`), use those; ask where
+they are. Read the list of required items once before starting.
 
 ## Workflow
 
