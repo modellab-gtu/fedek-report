@@ -1,10 +1,12 @@
 {
   "name": "fedek-report",
-  "owner": { "name": "modellab-gtu" },
+  "owner": {
+    "name": "modellab-gtu"
+  },
   "plugins": [
     {
       "name": "fedek-report",
-      "source": "./",
+      "source": "./plugin",
       "description": "Builds a FEDEK accreditation course file (ders dosyası) for one course and one semester as a single bookmarked PDF."
     }
   ]

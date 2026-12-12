@@ -25,7 +25,7 @@ skill. The ordinary Chat tab cannot open local files or run Word, so the report 
 - Microsoft Word (Word files are converted to PDF through Word)
 - Python 3 with `python-docx`, `openpyxl`, `matplotlib`, `Pillow`, `pypdf`
 - poppler (`pdftotext`, `pdfinfo`, `pdftoppm`, `pdfunite`) and Ghostscript
-- The commission's templates (cover page, Başarı Değerlendirme Formu): blank copies are in `templates/`
+- The commission's templates (cover page, Başarı Değerlendirme Formu): blank copies are in [`templates/`](templates)
 
 If something is missing, ask Claude to install what the skill needs.
 
@@ -37,7 +37,7 @@ If something is missing, ask Claude to install what the skill needs.
 /plugin install fedek-report --marketplace modellab-gtu/fedek-report
 ```
 
-**Claude Desktop on Windows, Code tab (manual):** copy `skills/fedek-report` from this repository to
+**Claude Desktop on Windows, Code tab (manual):** copy `plugin/skills/fedek-report` from this repository to
 `%USERPROFILE%\.claude\skills\fedek-report\`, restart the app, and type `/` in the Code tab: `fedek-report` should be in
 the list.
 
@@ -57,8 +57,8 @@ write, for example:
 
 ## What is in the skill
 
-- `skills/fedek-report/SKILL.md` — contents of the report, workflow, rules, technical notes
-- `skills/fedek-report/reference_build_exam_course.py` — a complete build script of one exam-type course, with all
+- `plugin/skills/fedek-report/SKILL.md` — contents of the report, workflow, rules, technical notes
+- `plugin/skills/fedek-report/reference_build_exam_course.md` — a complete build script of one exam-type course, with all
   personal names replaced by placeholders; Claude adapts it to your course
 - `templates/` — the department's blank cover page and assessment form, and its list of required items
 

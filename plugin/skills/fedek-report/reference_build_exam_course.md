@@ -1,3 +1,10 @@
+# Reference build script (exam-type course)
+
+A complete, working build script of one course with homeworks, a midterm and a final. Student and instructor names are
+placeholders. Save the code block below as `build.py` in the course's `FEDEK/work` folder, then adapt every constant, file
+name and text to the course at hand.
+
+```python
 # REFERENCE ONLY: a complete, working build script of one exam-type course (homeworks + midterm + final), with student and
 # instructor names replaced by placeholders. Copy it to <course>/FEDEK/work/build.py and adapt every constant and file name.
 # CHEM430 Spring 2026 FEDEK report: every component, then one combined PDF.  Usage: python3 build.py <course>/FEDEK
@@ -512,3 +519,4 @@ print("raised:", [(s["name"], round(s["grade"], 1), s["scale_letter"], s["letter
 print("students", N, "| letters", {k: v for k, v in counts.items() if v}, "| raised", [(s["name"], s["grade"], s["scale_letter"], s["letter"]) for s in RAISED])
 print("survey", [x[:4] for x in SURV], "weighted %.2f" % SVW[TI][2], "| midterm make-up", MKN)
 print("stats", {k: "%d %.1f" % v[:2] for k, v in ST.items()})
+```

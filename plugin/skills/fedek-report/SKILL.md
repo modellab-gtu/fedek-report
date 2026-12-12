@@ -22,9 +22,9 @@ intermediate. The instructor decides which course and term to do. Work one cours
    question-wise evaluation linked to the course learning outcomes (ÖÇ), general evaluation.
 
 The commission's list of required items and the blank templates (`Ders Dosyası Kapak Sayfası.docx`, `Başarı Değerlendirme Formu.docx`,
-`FEDEK-Ders Dosyasi icerigi_kimya.docx`) are in the `templates/` folder of this plugin when it was installed as a plugin. If the
-instructor has their own or newer copies (for the first user: `FEDEK_ALL_CLASSES/FEDEK_Komisyon_Request/`), use those; ask where
-they are. Read the list of required items once before starting.
+`FEDEK-Ders Dosyasi icerigi_kimya.docx`) come from the department's FEDEK commission. Ask the instructor where their copies are (for the first user:
+`FEDEK_ALL_CLASSES/FEDEK_Komisyon_Request/`). If they have none, blank copies are in the `templates` folder of the repository
+https://github.com/modellab-gtu/fedek-report : the instructor downloads them from there. Read the list of required items once before starting.
 
 ## Workflow
 
@@ -42,7 +42,7 @@ they are. Read the list of required items once before starting.
 3. **Ask only for what the instructor alone can supply**: class days and hours, exam dates if not on the papers, which
    assessments were not graded, and the marked exam papers (step 5).
 4. **Write `<course>/FEDEK/work/build.py`** — one script that produces every component PDF into `<course>/FEDEK/` and then
-   the combined PDF. Start from `reference_build_exam_course.py` in this skill folder (a full working example for a course
+   the combined PDF. Start from the code block in `reference_build_exam_course.md` in this skill folder (a full working example for a course
    with homeworks, midterm and final) and change every constant, file name and text. Keep a list `OPEN` of items the
    instructor has not confirmed: while it is non-empty the output is `DRAFT_<name>.pdf` in the course's FEDEK folder and
    the general evaluation is highlighted yellow; when empty, the final PDF is written to the final-PDF folder.
